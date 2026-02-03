@@ -1,0 +1,16 @@
+{
+  "name": "instagram-video-downloader",
+  "version": "1.0.0",
+  "description": "Instagram video downloader backend",
+  "main": "backend.js",
+  "scripts": {
+    "start": "node backend.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
